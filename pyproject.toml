@@ -1,0 +1,11 @@
+[project]
+name = "file-deduplicator"
+version = "0.1.0"
+description = "Find and report duplicate files by size and SHA-256 hash"
+requires-python = ">=3.9"
+
+[project.scripts]
+dedup = "dedup.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
